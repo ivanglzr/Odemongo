@@ -21,7 +21,7 @@
   },
   "homepage": "https://github.com/ivanglzr/Odemongo#readme",
   "dependencies": {
-    "mongodb": "6.8.0",
+    "mongodb": "7.9.0",
     "zod": "4.6.6"
   },
   "types": "./lib/types/index.d.ts",
